@@ -289,11 +289,23 @@ nav a.active::after {
   margin-top: 0;
 }
 
-.paper {
-  margin: 0 0 16px;
+.paper-list {
+  margin: 0;
+  padding-left: 1.3em;
+  list-style: disc;
 }
 
-.paper-title {
+.paper {
+  margin: 0 0 16px;
+  padding-left: 0.2em;
+}
+
+.paper::marker {
+  color: var(--ink);
+}
+
+.paper-title,
+.paper-venue {
   margin: 0;
   color: var(--ink);
   font-size: 1rem;
